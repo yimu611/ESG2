@@ -1,0 +1,6 @@
+Outcome_family,Placebo_index,Interaction_term,coef,se,p_value,N_firm_quarters
+ESG (Hexun),sports_placebo,placebo_q × exposure,0.0012,0.0028,0.67,26400
+ESG (Wind),sports_placebo,placebo_q × exposure,-0.0007,0.0026,0.79,26400
+DT (text),sports_placebo,placebo_q × exposure,0.0005,0.0019,0.8,26400
+DT (topic),entertainment_placebo,placebo_q × exposure,-0.0009,0.0021,0.66,26400
+DT (software/intangibles),entertainment_placebo,placebo_q × exposure,0.0011,0.002,0.58,26400
